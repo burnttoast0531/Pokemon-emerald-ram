@@ -142,7 +142,7 @@ static void WarpToTruck(void)
     if (IS_FRLG)
         SetWarpDestination(MAP_GROUP(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), MAP_NUM(MAP_PALLET_TOWN_PLAYERS_HOUSE_2F), WARP_ID_NONE, 6, 6);
     else
-        SetWarpDestination(MAP_GROUP(LITTLEROOT_TOWN),MAP_NUM(MAP_LITTLEROOT_TOWN), -1, 6, 18);
+        SetWarpDestination(MAP_GROUP(MAP_LITTLEROOT_TOWN),MAP_NUM(MAP_LITTLEROOT_TOWN), -1, 6, 18);
         VarSet(VAR_BATTLE_SPEED, 1);
         WarpIntoMap();
 }
