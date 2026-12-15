@@ -15088,14 +15088,15 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / HP Aware / Try To 2HKO / Smart Tera
 
-SPECIES_TREECKO
+SPECIES_SQUIRTLE
 Level: 9
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Hardy
-- MOVE_MEGA_DRAIN
-- MOVE_POUND
+Ball: Poke
+Ability: ABILITY_STURDY
+- MOVE_TACKLE
 - MOVE_LEAFAGE
-- MOVE_QUICK_ATTACK
+- MOVE_HARDEN
 
 === TRAINER_MAY_ROUTE_110_MUDKIP ===
 Name: MAY
@@ -15214,14 +15215,15 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / HP Aware / Try To 2HKO / Smart Tera
 
-SPECIES_TORCHIC
+SPECIES_CHARMANDER
 Level: 9
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Hardy
-- MOVE_EMBER
-- MOVE_QUICK_ATTACK
-- MOVE_FLAME_CHARGE
+Ball: Poke
+Ability: ABILITY_KEEN_EYE
 - MOVE_SCRATCH
+- MOVE_EMBER
+- MOVE_AGILITY
 
 === TRAINER_MAY_ROUTE_110_TREECKO ===
 Name: MAY
@@ -15340,14 +15342,15 @@ Music: Female
 Double Battle: No
 AI: Basic Trainer / Smart Switching / HP Aware / Try To 2HKO / Smart Tera
 
-SPECIES_MUDKIP
+SPECIES_BULBASAUR
 Level: 9
 IVs: 12 HP / 12 Atk / 12 Def / 12 SpA / 12 SpD / 12 Spe
 Nature: Hardy
-- MOVE_ROCK_THROW
-- MOVE_ROCK_SMASH
+Ability: ABILITY_WATER_ABSORB
+Ball: Poke
 - MOVE_TACKLE
 - MOVE_WATER_GUN
+- MOVE_TAIL_WHIP
 
 === TRAINER_MAY_ROUTE_110_TORCHIC ===
 Name: MAY

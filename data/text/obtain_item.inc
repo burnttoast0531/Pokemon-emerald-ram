@@ -2,7 +2,7 @@ gText_ObtainedTheItem::
 	.string "Obtained the {STR_VAR_2}!$"
 
 gText_TheBagIsFull::
-	.string "The BAG is full…$"
+	.string "The BAG is full… Get throwing!$"
 
 gText_PutItemInPocket::
 	.string "{PLAYER} put away the {STR_VAR_2}\n"
@@ -50,7 +50,7 @@ gText_FoundXItems::
 
 gText_CoinCaseIsFull::
 	.string "Too bad!\n"
-	.string "The COIN CASE is full…$"
+	.string "The COIN CASE is full… maybe cash them in genius.$"
 
 gText_NothingToPutThemIn::
 	.string "Too bad!\n"
